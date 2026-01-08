@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoSmart - Mapa Verde</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f7f5;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 15px 40px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* CONTENEDOR */
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px;
+        }
+
+        /* SECCIÓN MAPA */
+        .map-section h1 {
+            color: #2e7d32;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .map-section p {
+            color: #666;
+            font-size: 16px;
+        }
+
+        .btn {
+            margin-top: 25px;
+            padding: 12px 30px;
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #43a047;
+        }
+
+        /* SECCIÓN RECICLA */
+        .recicla-section h2 {
+            color: #2e7d32;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .recicla-item {
+            background: white;
+            padding: 15px 30px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+            border: 1px solid #ddd;
+            transition: 0.2s;
+        }
+
+        .recicla-item:hover {
+            background-color: #e8f5e9;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        ECOESMART
+    </header>
+
+    <div class="container">
+        <!-- MAPA -->
+        <div class="map-section">
+            <h1>Tu Mapa Verde Personalizado</h1>
+            <p>Encuentra centros de reciclaje cercanos a ti</p>
+            <button class="btn" onclick="verMapa()">Ver mapa</button>
+        </div>
+
+        <!-- RECICLA -->
+        <div class="recicla-section">
+            <h2>Recicla en 3 Pasos</h2>
+<a class="recicla-item" href="{{ url_for('plastico') }}">♻ Plástico</a>
+
+<a class="recicla-item" href="{{ url_for('papel') }}">📄 Papel</a>
+
+<a class="recicla-item" href="{{ url_for('vidrio') }}">🍾 vidrio</a>
+
+<a class="recicla-item" href="{{ url_for('login') }}">inicio de sesion</a>
+
+<a class="recicla-item" href="{{ url_for('register') }}">Registro</a>
+        </div>
+    </div>
+
+    <script>
+        function verMapa() {
+            window.location.href = "https://www.google.com/maps/search/centros+de+reciclaje+cerca+de+mi";
+        }
+
+        function reciclar(material) {
+            alert("Información sobre reciclaje de " + material);
+        }
+    </script>
+<footer>
+        © 2025 EcoSmart · Cuidemos el planeta
+    </footer>
+</body>
+</html>

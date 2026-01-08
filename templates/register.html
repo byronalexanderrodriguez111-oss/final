@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro</title>
+<style>
+body { font-family: Arial; background:#f5f7f5; display:flex; justify-content:center; align-items:center; height:100vh; }
+form { background:white; padding:30px; border-radius:10px; width:300px; }
+h2 { color:#2e7d32; text-align:center; }
+input, button { width:100%; padding:10px; margin-top:10px; }
+button { background:#4caf50; border:none; color:white; cursor:pointer; }
+a { display:block; text-align:center; margin-top:10px; color:#2e7d32; }
+</style>
+</head>
+<body>
+
+<form method="POST">
+    <h2>Registro</h2>
+    <input type="text" name="name" placeholder="Nombre" required>
+    <input type="email" name="email" placeholder="Correo" required>
+    <input type="password" name="password" placeholder="Contraseña" required>
+    <button type="submit">Registrarse</button>
+    <a href="{{ url_for('login') }}">Ya tengo cuenta</a>
+</form>
+
+</body>
+</html>

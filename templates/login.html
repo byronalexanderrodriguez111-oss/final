@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Iniciar Sesión</title>
+<style>
+body { font-family: Arial; background:#f5f7f5; display:flex; justify-content:center; align-items:center; height:100vh; }
+form { background:white; padding:30px; border-radius:10px; width:300px; }
+h2 { color:#2e7d32; text-align:center; }
+input, button { width:100%; padding:10px; margin-top:10px; }
+button { background:#4caf50; border:none; color:white; cursor:pointer; }
+a { display:block; text-align:center; margin-top:10px; color:#2e7d32; }
+</style>
+</head>
+<body>
+
+<form method="POST">
+    <h2>Iniciar Sesión</h2>
+    <input type="email" name="email" placeholder="Correo" required>
+    <input type="password" name="password" placeholder="Contraseña" required>
+    <button type="submit">Entrar</button>
+    <a href="{{ url_for('register') }}">Crear cuenta</a>
+</form>
+
+</body>
+</html>
